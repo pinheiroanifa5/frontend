@@ -1,0 +1,25 @@
+fragment LoginPageParts on LoginPage {
+  __typename
+  brandTagline
+  heroTitle
+  heroDescription
+  formTitle
+  formSubtitle
+  emailLabel
+  emailPlaceholder
+  passwordLabel
+  forgotPassword
+  submitButton
+  demoButton
+  footer
+}
+
+fragment DashboardPageParts on DashboardPage {
+  __typename
+  welcomePrefix
+  subtitle
+  card1Title
+  card1Description
+  card2Title
+  card2Description
+}

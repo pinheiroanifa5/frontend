@@ -1,0 +1,109 @@
+query loginPage($relativePath: String!) {
+  loginPage(relativePath: $relativePath) {
+    ... on Document {
+      _sys {
+        filename
+        basename
+        hasReferences
+        breadcrumbs
+        path
+        relativePath
+        extension
+      }
+      id
+    }
+    ...LoginPageParts
+  }
+}
+
+query loginPageConnection($before: String, $after: String, $first: Float, $last: Float, $sort: String, $filter: LoginPageFilter) {
+  loginPageConnection(
+    before: $before
+    after: $after
+    first: $first
+    last: $last
+    sort: $sort
+    filter: $filter
+  ) {
+    pageInfo {
+      hasPreviousPage
+      hasNextPage
+      startCursor
+      endCursor
+    }
+    totalCount
+    edges {
+      cursor
+      node {
+        ... on Document {
+          _sys {
+            filename
+            basename
+            hasReferences
+            breadcrumbs
+            path
+            relativePath
+            extension
+          }
+          id
+        }
+        ...LoginPageParts
+      }
+    }
+  }
+}
+
+query dashboardPage($relativePath: String!) {
+  dashboardPage(relativePath: $relativePath) {
+    ... on Document {
+      _sys {
+        filename
+        basename
+        hasReferences
+        breadcrumbs
+        path
+        relativePath
+        extension
+      }
+      id
+    }
+    ...DashboardPageParts
+  }
+}
+
+query dashboardPageConnection($before: String, $after: String, $first: Float, $last: Float, $sort: String, $filter: DashboardPageFilter) {
+  dashboardPageConnection(
+    before: $before
+    after: $after
+    first: $first
+    last: $last
+    sort: $sort
+    filter: $filter
+  ) {
+    pageInfo {
+      hasPreviousPage
+      hasNextPage
+      startCursor
+      endCursor
+    }
+    totalCount
+    edges {
+      cursor
+      node {
+        ... on Document {
+          _sys {
+            filename
+            basename
+            hasReferences
+            breadcrumbs
+            path
+            relativePath
+            extension
+          }
+          id
+        }
+        ...DashboardPageParts
+      }
+    }
+  }
+}
