@@ -1,0 +1,8 @@
+{
+  "welcomePrefix": "Bem-vindo,",
+  "subtitle": "Selecione a operação que pretende realizar no Portal do Perito.",
+  "card1Title": "Iniciar Peritagem do Zero",
+  "card1Description": "Inicie um novo processo de averiguação, recolha de danos e criação de relatório fotográfico para um novo sinistro.",
+  "card2Title": "Continuar Levantamento",
+  "card2Description": "Aceda ao histórico de processos em curso para retomar uma peritagem pendente ou consultar relatórios anteriores."
+}

@@ -1,0 +1,14 @@
+{
+  "brandTagline": "PERITAGEM AUTO",
+  "heroTitle": "Portal do Perito.",
+  "heroDescription": "Plataforma digital que permite registar sinistros, gerir evidências e gerar relatórios técnicos de forma rápida e precisa.",
+  "formTitle": "Bem-vindo",
+  "formSubtitle": "Introduza as suas credenciais Odoo.",
+  "emailLabel": "Utilizador / E-mail",
+  "emailPlaceholder": "utilizador@impar.cv",
+  "passwordLabel": "Palavra-passe",
+  "forgotPassword": "Esqueceu a senha?",
+  "submitButton": "Iniciar peritagem",
+  "demoButton": "Explorar em Modo Demonstração",
+  "footer": "IMPAR Seguros, S.A."
+}
